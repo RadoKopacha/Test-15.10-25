@@ -1,0 +1,14 @@
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\bin\Debug\net8.0\Izpitvane 11.10.exe
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\bin\Debug\net8.0\Izpitvane 11.10.deps.json
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\bin\Debug\net8.0\Izpitvane 11.10.runtimeconfig.json
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\bin\Debug\net8.0\Izpitvane 11.10.dll
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\bin\Debug\net8.0\Izpitvane 11.10.pdb
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\Izpitvane 11.10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\Izpitvane 11.10.AssemblyInfoInputs.cache
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\Izpitvane 11.10.AssemblyInfo.cs
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\Izpitvane 11.10.csproj.CoreCompileInputs.cache
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\Izpitvane 11.10.dll
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\refint\Izpitvane 11.10.dll
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\Izpitvane 11.10.pdb
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\Izpitvane 11.10.genruntimeconfig.cache
+C:\Users\1212-1\Documents\Radoslav 11a\Izpitvane 11.10\Izpitvane 11.10\obj\Debug\net8.0\ref\Izpitvane 11.10.dll
